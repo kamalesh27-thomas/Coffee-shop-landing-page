@@ -1,0 +1,75 @@
+/* Custom Variable Definitions & Scrollbar configurations */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom Webkit scrollbar for premium feel */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #1C0D0B;
+}
+::-webkit-scrollbar-thumb {
+    background: #6F4E37;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #D4AF37;
+}
+
+/* Scroll reveal initial state class */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+/* Active visible state of scroll reveal */
+.scroll-reveal.reveal-active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Custom Steam Keyframes for Hero Steam */
+@keyframes steam {
+  0% {
+    transform: translateY(0) scaleX(1);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateY(-30px) scaleX(1.3) skewX(-5deg);
+    opacity: 0.3;
+  }
+  100% {
+    transform: translateY(-60px) scaleX(1.6) skewX(5deg);
+    opacity: 0;
+  }
+}
+
+.steam-particle {
+  display: inline-block;
+  animation: steam 4s ease-in-out infinite;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+    background: rgba(37, 22, 20, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px border rgba(255, 255, 255, 0.05);
+}
+
+/* Sticky Navbar Styles */
+#navbar.scrolled {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+#navbar.scrolled > div {
+    background: rgba(28, 13, 11, 0.9);
+    border-color: rgba(212, 175, 55, 0.15);
+    box-shadow: 0 10px 30px -10px rgba(0,0,0,0.5);
+}

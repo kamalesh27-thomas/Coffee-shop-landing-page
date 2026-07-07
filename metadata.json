@@ -1,0 +1,6 @@
+{
+  "name": "Brew Haven Café",
+  "description": "A premium modern landing page for a luxury coffee shop featuring interactive menus, reservations, and fluid animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
